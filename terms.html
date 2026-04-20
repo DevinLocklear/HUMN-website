@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — HUMN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #080910;
+      --border: rgba(255,255,255,0.07);
+      --accent: #c45aff;
+      --text: #f0f0f5;
+      --muted: #8a8a9a;
+    }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Syne', sans-serif;
+      line-height: 1.7;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 48px;
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .nav-logo img { width: 32px; height: 32px; border-radius: 8px; }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 24px;
+    }
+    .label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-family: 'DM Mono', monospace;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 48px;
+      font-weight: 800;
+      letter-spacing: -2px;
+      margin-bottom: 8px;
+    }
+    .date {
+      font-size: 13px;
+      color: var(--muted);
+      font-family: 'DM Mono', monospace;
+      margin-bottom: 48px;
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 40px 0 12px;
+      letter-spacing: -0.3px;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--muted);
+      font-weight: 400;
+      margin-bottom: 12px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 48px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      font-family: 'DM Mono', monospace;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="/" class="nav-logo">
+      <img src="https://i.imgur.com/ywgtHOK.png" alt="HUMN" />
+      HUMN
+    </a>
+  </nav>
+  <main>
+    <div class="label">Legal</div>
+    <h1>Terms of Service</h1>
+    <div class="date">Last updated: April 19, 2026</div>
+
+    <p>These Terms of Service ("Terms") govern your use of HUMN, including the HUMN Discord bot and HUMNbot.com website. By using HUMN, you agree to these Terms.</p>
+
+    <h2>1. Description of Service</h2>
+    <p>HUMN is a Discord bot that connects to users' email inboxes to detect and report collectible product order confirmations. The service provides real-time checkout alerts, group analytics, and leaderboard tracking within Discord servers.</p>
+
+    <h2>2. Eligibility</h2>
+    <p>You must be at least 13 years of age to use HUMN, and comply with Discord's Terms of Service. By using HUMN, you represent that you meet these requirements.</p>
+
+    <h2>3. Account and Access</h2>
+    <ul>
+      <li>You are responsible for maintaining the security of your email credentials and Discord account</li>
+      <li>You may only connect email accounts that you own and have authorization to use</li>
+      <li>One group per user — you may not create multiple groups to circumvent limitations</li>
+      <li>HUMN reserves the right to suspend or terminate access for violations of these Terms</li>
+    </ul>
+
+    <h2>4. Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Use HUMN to monitor email accounts you do not own or have authorization to access</li>
+      <li>Attempt to reverse engineer, scrape, or exploit the HUMN service</li>
+      <li>Use HUMN in any way that violates applicable laws or regulations</li>
+      <li>Share your join code publicly in a way that allows unauthorized access to your group</li>
+    </ul>
+
+    <h2>5. Subscription and Billing</h2>
+    <ul>
+      <li>HUMN Pro requires a one-time setup fee of $350 and a recurring monthly fee of $50</li>
+      <li>The setup fee covers your first month of service</li>
+      <li>Subscriptions renew automatically each month until cancelled</li>
+      <li>If a payment fails, you will receive a notification and have 3 days to update your payment method before access is suspended</li>
+      <li>Refunds are not provided for partial months of service</li>
+      <li>Beta access is provided free of charge for 30 days by invitation only and does not require payment</li>
+    </ul>
+
+    <h2>6. Email Access and Data</h2>
+    <ul>
+      <li>By connecting your Gmail or Yahoo inbox, you authorize HUMN to read your inbox for the purpose of detecting order confirmation emails</li>
+      <li>HUMN requests read-only access to Gmail inboxes</li>
+      <li>HUMN does not store full email contents — only parsed order data (product, price, quantity, retailer, date)</li>
+      <li>You may disconnect your email at any time using the /disconnect-email command</li>
+    </ul>
+
+    <h2>7. Disclaimer of Warranties</h2>
+    <p>HUMN is provided "as is" without warranties of any kind. We do not guarantee that the service will be uninterrupted, error-free, or that all order confirmations will be detected. Retailer email formats change frequently and may affect detection accuracy.</p>
+
+    <h2>8. Limitation of Liability</h2>
+    <p>To the maximum extent permitted by law, HUMN and its operators shall not be liable for any indirect, incidental, or consequential damages arising from your use of the service, including missed checkout detections or data loss.</p>
+
+    <h2>9. Changes to the Service</h2>
+    <p>We reserve the right to modify, suspend, or discontinue any part of the service at any time. We will provide reasonable notice of significant changes via our Discord server.</p>
+
+    <h2>10. Changes to These Terms</h2>
+    <p>We may update these Terms from time to time. Continued use of HUMN after changes constitutes acceptance of the updated Terms.</p>
+
+    <h2>11. Contact</h2>
+    <p>For questions about these Terms, please reach out through our <a href="https://discord.gg/">Discord server</a>.</p>
+  </main>
+  <footer>© 2026 HUMN. All rights reserved.</footer>
+</body>
+</html>
